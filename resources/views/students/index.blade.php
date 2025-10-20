@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
     <h2>Danh sách sinh viên và các môn học đã đăng ký</h2>
-    <table>
+    <table class="modern-table">
         <tr>
             <th>STT</th>
             <th>Họ tên</th>

@@ -2,7 +2,7 @@
 @extends('layouts.app')
 @section('content')
     <h2>Danh sách User và Profile</h2>
-    <table border="1" cellpadding="5">
+    <table class="modern-table">
         <tr>
             <th>Tên</th>
             <th>Email</th>

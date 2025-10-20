@@ -3,7 +3,7 @@
 @section('content')
     <h2>Danh sách sản phẩm</h2>
     <a href="{{ route('products.create') }}">Thêm sản phẩm</a>
-    <table>
+    <table class="modern-table">
         <tr>
             <th>Tên</th>
             <th>Giá</th>

@@ -1,11 +1,59 @@
-@import 'tailwindcss';
+/* --- Style cho toàn bộ bảng --- */
+.modern-table {
+    width: 100%;                 /* Bảng chiếm toàn bộ chiều rộng */
+    border-collapse: collapse;   /* Gộp các đường viền lại cho đẹp */
+    margin: 25px 0;              /* Khoảng cách trên dưới với các phần tử khác */
+    font-size: 1em;
+    font-family: sans-serif;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); /* Thêm hiệu ứng bóng đổ tinh tế */
+}
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-@source '../**/*.blade.php';
-@source '../**/*.js';
+/* --- Style cho từng ô trong bảng (cả header và data) --- */
+.modern-table th,
+.modern-table td {
+    padding: 12px 15px; /* Đây là phần padding bạn muốn, tạo khoảng trống bên trong ô */
+    border: 1px solid #dddddd; /* Đường viền xám nhạt cho từng ô */
+    text-align: left; /* Căn chữ về bên trái */
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+/* --- Style riêng cho phần tiêu đề của bảng --- */
+.modern-table thead tr {
+    background-color: #009879; /* Màu nền xanh lá hiện đại */
+    color: #ffffff;             /* Chữ màu trắng */
+    text-align: left;
+    font-weight: bold;
+}
+
+/* --- Style cho các dòng dữ liệu --- */
+.modern-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+/* --- Hiệu ứng "Zebra-striping": Các dòng chẵn lẻ có màu khác nhau để dễ đọc --- */
+.modern-table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+/* --- Hiệu ứng khi di chuột vào một dòng --- */
+.modern-table tbody tr:hover {
+    background-color: #e1e1e1; /* Đổi màu nền khi hover */
+    cursor: pointer;
+}
+
+/* --- Style cho các nút Sửa/Xóa --- */
+.modern-table .action-edit {
+    color: #007bff; /* Màu xanh dương */
+    text-decoration: none;
+    font-weight: bold;
+}
+.modern-table .action-delete {
+    color: #dc3545; /* Màu đỏ */
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.modern-table .action-edit:hover,
+.modern-table .action-delete:hover {
+    text-decoration: underline;
 }
